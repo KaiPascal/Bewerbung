@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bewerbung von Kai Echterhagen</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #1f2937, #374151);
+            color: #f3f4f6;
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+            border-radius: 12px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #e0e7ff;
+        }
+        h1 {
+            margin-bottom: 0;
+            font-weight: 700;
+            font-size: 2.5rem;
+        }
+        nav {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        nav button {
+            background-color: #3b82f6;
+            color: white;
+            border: none;
+            padding: 12px 26px;
+            margin: 0 12px;
+            cursor: pointer;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 10px rgba(59, 130, 246, 0.5);
+        }
+        nav button:hover {
+            background-color: #2563eb;
+            box-shadow: 0 6px 14px rgba(37, 99, 235, 0.7);
+        }
+        section {
+            display: none;
+        }
+        section.active {
+            display: block;
+        }
+        .resume {
+            background-color: #111827;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.7);
+            line-height: 1.6;
+            position: relative;
+            min-height: 400px;
+            color: #d1d5db;
+        }
+        .photo-container {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            width: 140px;
+            height: 180px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid #3b82f6;
+            background-color: #1f2937;
+            box-shadow: 0 0 12px rgba(59, 130, 246, 0.8);
+        }
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .resume-text {
+            max-width: 650px;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+            background-color: #000;
+        }
+        .video-container iframe {
+            position: absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            border: none;
+            border-radius: 12px;
+        }
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 14px;
+            color: #9ca3af;
+            font-style: italic;
+        }
+        h2 {
+            color: #60a5fa;
+            margin-top: 1.4rem;
+            margin-bottom: 0.6rem;
+        }
+        p, ul {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        ul {
+            padding-left: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bewerbung von Kai Echterhagen</h1>
+    <p>Willkommen auf meiner digitalen Bewerbungsseite!</p>
+</header>
+
+<nav>
+    <button onclick="showSection('video')">Bewerbungsvideo</button>
+    <button onclick="showSection('resume')">Lebenslauf</button>
+</nav>
+
+<section id="video" class="active">
+    <div class="video-container">
+        <!-- YouTube Video-ID bitte anpassen -->
+        <iframe src="https://www.youtube.com/embed/dein_video_id" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="resume">
+    <div class="resume">
+        <div class="photo-container">
+            <img src="https://via.placeholder.com/140x180.png?text=Dein+Foto" alt="Foto von Kai Echterhagen" />
+        </div>
+        <div class="resume-text">
+            <p><strong>Kai Echterhagen</strong><br />
+            Geboren am 10. Februar 1987 in Herrenberg</p>
+
+            <h2>Schulbildung</h2>
+            <p><strong>1993–2006</strong><br />
+            Albert-Einstein-Gymnasium Böblingen (G13), Abitur</p>
+
+            <h2>Wehrdienst</h2>
+            <p><strong>2006–2007</strong><br />
+            Rettungssanitäter im Wehrdienst, Standort Straubing</p>
+
+            <h2>Studium & Orientierungsphase</h2>
+            <p><strong>2007–2009</strong><br />
+            Studium von Mathematik, Informatik, Psychologie und Medizin an den Universitäten Stuttgart, Tübingen und Berlin (jeweils ca. 1 Semester)</p>
+
+            <h2>Ausbildungen (Praxisphasen)</h2>
+            <p><strong>2009–2010</strong><br />
+            Bauzeichner, Architekturbüro Renz, Holzgerlingen</p>
+            <p><strong>2010–2011</strong><br />
+            Winzer, Weingut Trapp, Ipsheim</p>
+            <p><strong>2011–2012</strong><br />
+            Hotelfachmann, Hotel Bavaria, Zwiesel</p>
+
+            <h2>Skat-Bundesliga & Wettkampferfahrung</h2>
+            <p><strong>2013–2014</strong><br />
+            Mitglied der Bundesliga-Mannschaft „Die Unbestechlichen“ im Deutschen Online-Skatverband (DOSKV). Aktive Teilnahme an Wettkämpfen in der Bundesligasaison 2013.</p>
+
+            <h2>Berufserfahrung / Praktika</h2>
+            <p><strong>2014–2016</strong><br />
+            Diverse Jobs und Praktika, unter anderem in Gastronomie und Einzelhandel</p>
+
+            <h2>Umschulung Softwareingenieur</h2>
+            <p><strong>2016–2017</strong><br />
+            Umschulung zum Softwareingenieur (Theorie erfolgreich abgeschlossen, Praktikum nicht realisiert)</p>
+
+            <h2>Tätigkeiten auf Sylt</h2>
+            <p><strong>2017–2018</strong><br />
+            Einzelhandel Teehandel, „Teecompany“ Sylt</p>
+
+            <h2>Jobs in München und Stuttgart</h2>
+            <p><strong>2018–2019</strong><br />
+            Diverse Tätigkeiten in München</p>
+            <p><strong>2019–2020</strong><br />
+            Diverse Tätigkeiten in Stuttgart</p>
+
+            <h2>Denksport- & Entwicklungsphase</h2>
+            <p><strong>2020–2024</strong><br />
+            Intensive Beschäftigung mit Schachtheorie, Eröffnungen und Spielanalysen. Teilnahme an Online-Turnieren und Arena-Formaten mit dem Ziel, einen offiziellen Online-Wettkampftitel zu erwerben.</p>
+
+            <h2>Aktueller Status</h2>
+            <p><strong>2024–heute</strong><br />
+            Berufliche Neuorientierung und aktive Bewerbungsphase</p>
+
+            <h2>Profil</h2>
+            <p>Analytisch denkender, vielseitig erfahrener Mitarbeiter mit hoher Lernbereitschaft und Belastbarkeit. Fundierte Praxis in Dienstleistungs-, Gastronomie- und Einzelhandelsbereichen sowie ausgeprägte Kompetenzen im strategischen Denken durch langjährige Denksportaktivitäten.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© Kai Echterhagen - Bewerbung 2025</p>
+</footer>
+
+<script>
+    function showSection(sectionId) {
+        document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+        document.getElementById(sectionId).classList.add('active');
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
